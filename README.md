@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey all, I'm PortlandWilson 🍃
 
-<!--
-**PortlandWilson/PortlandWilson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Security researcher.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Into drums and painting
+- A firm believer in good documentation
+- ⚡ I have a folder called misc that I never open.
+- Dart
+- Python & PyTorch
+- Perl
+- TypeScript, React & Node.js
+- Java & Kotlin
+- 🧪 Exploring self-hosting
+- 🔨 Building a local-first app
+- 📚 Learning Perl and Go
+- Learning Vietnamese & Polish
+- 🎯 Interested in CLI design and open source
+- 💬 Ask me about web performance
+- 📍 Based in Cape Town South Africa
+- 🔭 Currently building a self-hosted dashboard
